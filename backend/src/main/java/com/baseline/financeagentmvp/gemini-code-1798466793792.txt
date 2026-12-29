@@ -1,0 +1,18 @@
+finance-agent-mvp/
+├── src/main/java/com/agent/finance/
+│   ├── FinanceAgentApplication.java     # 启动类
+│   ├── config/
+│   │   └── AgentConfig.java             # ChatClient 与 System Prompt 配置
+│   ├── controller/
+│   │   └── AgentController.java         # 对话、文件上传、人工审批接口
+│   ├── entity/
+│   │   ├── DeptBudget.java              # 部门预算表实体
+│   │   └── AuditRecord.java             # 审核记录表实体
+│   ├── repository/
+│   │   ├── DeptBudgetRepository.java    # JPA 预算查询
+│   │   └── AuditRecordRepository.java   # JPA 审核落库
+│   └── tools/
+│       └── FinanceTools.java            # 核心：封装的 3 个 Agent 业务技能
+└── src/main/resources/
+    ├── application.yml                  # 数据库与大模型配置
+    └── init.sql                         # 建表与初始化测试数据
